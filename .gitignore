@@ -32,3 +32,13 @@ games/fkszw/docs/tutorials/**/narration/
 *.mp3
 games/fkszw/docs/tutorials/out/
 games/fkszw/docs/tutorials/sims/
+
+# race 并行求解 worker 临时分片
+*.w0
+*.w1
+*.w2
+*.w3
+*.w4
+*.w5
+*.w6
+*.w7
