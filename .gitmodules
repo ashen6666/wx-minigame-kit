@@ -1,0 +1,6 @@
+[submodule "games/fkszw"]
+	path = games/fkszw
+	url = https://github.com/ashen6666/fkszw.git
+[submodule "games/sheep"]
+	path = games/sheep
+	url = https://github.com/ashen6666/sheep.git
