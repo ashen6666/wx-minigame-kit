@@ -23,17 +23,11 @@ NUL
 # vendor 由 scripts\setup.cmd 自动 clone,不入库
 vendor/WMPFDebugger/
 
-# 教程输出中的截帧 png 也是视频产物
-games/fkszw/docs/tutorials/**/frames/
-games/fkszw/docs/tutorials/**/narration/
-
-# 视频与音频产物(教程 mp4/配音 mp3/截帧)
+# 视频与音频产物
 *.mp4
 *.mp3
-games/fkszw/docs/tutorials/out/
-games/fkszw/docs/tutorials/sims/
 
-# race ������� worker ��ʱ��Ƭ
+# race 并行求解 worker 临时分片
 *.w0
 *.w1
 *.w2
@@ -42,3 +36,6 @@ games/fkszw/docs/tutorials/sims/
 *.w5
 *.w6
 *.w7
+
+# games/fkszw、games/sheep 为 git submodule,
+# 各自忽略规则见子仓内的 .gitignore
