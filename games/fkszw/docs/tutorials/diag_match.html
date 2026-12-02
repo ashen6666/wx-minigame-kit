@@ -1,0 +1,66 @@
+<!DOCTYPE html><meta charset=utf-8>
+<body style="font-family:monospace;background:#111;color:#0f0;padding:14px">
+<pre id=out>running...</pre>
+<script>
+// 对每件特征物品：贴图不透明像素平均色  vs  截图在[直接位置]和[镜像位置]处、
+// 落在贴图alpha遮罩内的像素平均色。位置选色差小者；同时报告直接位置的色差=颜色偏差。
+const camX=439.3, camY=780, S=0.6384615384615385, CW=561, CH=996;
+const TYPES=[39,75,41,85,626,337];
+function loadImg(src){return new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src;});}
+Promise.all([
+  loadImg('screen_now.png'),
+  fetch('board_now.json').then(x=>x.json()),
+  fetch('sprites/manifest.json').then(x=>x.json())
+]).then(async ([shot,board,manifest])=>{
+  const SW=shot.naturalWidth, SH=shot.naturalHeight;
+  const sc=document.createElement('canvas');sc.width=SW;sc.height=SH;
+  const sg=sc.getContext('2d');sg.drawImage(shot,0,0);
+  const sdata=sg.getImageData(0,0,SW,SH).data;
+  const kx=SW/CW, ky=SH/CH;
+  const lines=[];
+  for(const t of TYPES){
+    if(!manifest[t])continue;
+    const im=await loadImg('sprites/'+manifest[t].file).catch(()=>null);
+    if(!im)continue;
+    const mc=document.createElement('canvas');mc.width=im.width;mc.height=im.height;
+    const mg=mc.getContext('2d');mg.drawImage(im,0,0);
+    const md=mg.getImageData(0,0,im.width,im.height).data;
+    // find one visible item of this type, get its rect
+    const item=board.items.find(i=>i.type===t&&i.rect&&!i.coveredLive);
+    if(!item)continue;
+    const r=item.rect;
+    // sprite opaque mask avg color
+    let sr=0,sgg=0,sb=0,sn=0;
+    for(let i=0;i<md.length;i+=4){if(md[i+3]>180){sr+=md[i];sgg+=md[i+1];sb+=md[i+2];sn++;}}
+    if(!sn)continue; sr/=sn;sgg/=sn;sb/=sn;
+    // sample screenshot at a grid over the item rect, using sprite alpha as mask
+    function sampleAt(cx0,cy0){ // canvas top-left of item
+      let rr=0,gg=0,bb=0,n=0;
+      for(let py=0;py<im.height;py+=3)for(let px=0;px<im.width;px+=3){
+        const a=md[(py*im.width+px)*4+3]; if(a<180)continue;
+        // map sprite px -> item rect -> canvas -> shot
+        const cxc=cx0+(px/im.width)*r.w*S;
+        const cyc=cy0+(py/im.height)*r.h*S;
+        const sxp=Math.round(cxc*kx), syp=Math.round(cyc*ky);
+        if(sxp<0||syp<0||sxp>=SW||syp>=SH)continue;
+        const si=(syp*SW+sxp)*4; // shot is RGBA? bpp from ct; assume 3 or 4
+        const bpp=(sc.getContext('2d')?4:4);
+        const off=(syp*SW+sxp)*4;
+        rr+=sdata[off];gg+=sdata[off+1];bb+=sdata[off+2];n++;
+      }
+      return n?{r:rr/n,g:gg/n,b:bb/n,n}:null;
+    }
+    const dx=(r.x-camX)*S+CW/2, dy=(r.y-camY)*S+CH/2;         // direct top-left
+    const mx=CW-((r.x+r.w-camX)*S+CW/2), my=dy;               // mirror x top-left
+    const sd=sampleAt(dx,dy), sm=sampleAt(mx,my);
+    function dist(s){if(!s)return 1e9;return Math.abs(s.r-sr)+Math.abs(s.g-sgg)+Math.abs(s.b-sb);}
+    const dd=dist(sd), dm=dist(sm);
+    lines.push('type'+t+' '+manifest[t].name+' spriteAvg('+sr.toFixed(0)+','+sgg.toFixed(0)+','+sb.toFixed(0)+')'
+      +' | direct('+ (sd?[sd.r.toFixed(0),sd.g.toFixed(0),sd.b.toFixed(0)].join(','):'-') +') d='+dd.toFixed(0)
+      +' | mirror('+(sm?[sm.r.toFixed(0),sm.g.toFixed(0),sm.b.toFixed(0)].join(','):'-')+') d='+dm.toFixed(0)
+      +' => '+(dd<dm?'DIRECT':'MIRROR')+' (colorDelta@direct='+dd.toFixed(0)+')');
+  }
+  document.getElementById('out').textContent=lines.join('\n');
+  document.title='done';
+}).catch(e=>{document.getElementById('out').textContent='ERR '+e;document.title='err';});
+</script>

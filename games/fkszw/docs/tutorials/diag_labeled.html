@@ -1,0 +1,32 @@
+<!DOCTYPE html><meta charset=utf-8>
+<body style="margin:0;background:#111;font-family:sans-serif">
+<div id=info style="color:#0f0;padding:4px;font-size:13px">同帧：screen_now + board_now。标签=该物品名，位置=直接映射 (world-cam)*S+canvas/2。若标签正好压在同名物品上=映射正确。</div>
+<canvas id=cv></canvas>
+<script>
+const camX=439.3, camY=780, S=0.6384615384615385, CW=561, CH=996;
+Promise.all([
+  new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src='screen_now.png?'+Date.now();}),
+  fetch('board_now.json').then(x=>x.json())
+]).then(([img,board])=>{
+  const cv=document.getElementById('cv');cv.width=CW;cv.height=CH;
+  const g=cv.getContext('2d');
+  g.drawImage(img,0,0,CW,CH);
+  // pick 8 spread-out clickable items covering left/right/top/bottom
+  const its=board.items.filter(i=>i.rect&&!i.coveredLive).map(i=>{
+    const cx=i.rect.x+i.rect.w/2, cy=i.rect.y+i.rect.h/2;
+    return {name:i.name,cx,cy,sx:(cx-camX)*S+CW/2,sy:(cy-camY)*S+CH/2};
+  }).filter(o=>o.sx>25&&o.sx<CW-25&&o.sy>25&&o.sy<CH-25);
+  // spread selection: sort by sx, take every k-th
+  its.sort((a,b)=>a.sx-b.sx);
+  const k=Math.max(1,Math.floor(its.length/8));
+  const sel=[];for(let i=0;i<its.length&&sel.length<8;i+=k)sel.push(its[i]);
+  g.font='bold 13px sans-serif';
+  sel.forEach(o=>{
+    g.strokeStyle='#00ff00';g.lineWidth=2;
+    g.beginPath();g.arc(o.sx,o.sy,16,0,7);g.stroke();
+    g.fillStyle='#ff0';g.fillText(o.name,o.sx+18,o.sy+4);
+  });
+  document.getElementById('info').textContent+=' | tested '+its.length+' clickable, labeled '+sel.length;
+  document.title='done';
+}).catch(e=>{document.title='ERR';document.getElementById('info').textContent='ERR '+e;});
+</script>

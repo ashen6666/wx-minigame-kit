@@ -1,0 +1,133 @@
+{
+  "game": "fkszw",
+  "solved": true,
+  "steps": 8,
+  "plan": [
+    {
+      "n": 6,
+      "hid": "Comp.256672",
+      "uid": "62-4#6",
+      "id": "62-4",
+      "cx": 305.33734939759034,
+      "cy": 917.9999999999999,
+      "type": 62,
+      "name": "帆布袋",
+      "kind": "order"
+    },
+    {
+      "n": 3,
+      "hid": "Comp.256668",
+      "uid": "62-6#3",
+      "id": "62-6",
+      "cx": 881.3373493975903,
+      "cy": 453.9999999999999,
+      "type": 62,
+      "name": "帆布袋",
+      "kind": "order"
+    },
+    {
+      "n": 4,
+      "hid": "Comp.256669",
+      "uid": "62-7#4",
+      "id": "62-7",
+      "cx": 374.33734939759034,
+      "cy": 783.9999999999999,
+      "type": 62,
+      "name": "帆布袋",
+      "kind": "order"
+    },
+    {
+      "n": 5,
+      "hid": "Comp.256671",
+      "uid": "62-8#5",
+      "id": "62-8",
+      "cx": 17.337349397590344,
+      "cy": 306.9999999999999,
+      "type": 62,
+      "name": "帆布袋",
+      "kind": "order"
+    },
+    {
+      "n": 7,
+      "hid": "Comp.256674",
+      "uid": "5-2#7",
+      "id": "5-2",
+      "cx": 281.33734939759034,
+      "cy": 762.9999999999999,
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 0,
+      "hid": "Comp.256665",
+      "uid": "5-4#0",
+      "id": "5-4",
+      "cx": 268.33734939759034,
+      "cy": 957.9999999999999,
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 1,
+      "hid": "Comp.256666",
+      "uid": "5-5#1",
+      "id": "5-5",
+      "cx": 934.3373493975903,
+      "cy": 486.9999999999999,
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 2,
+      "hid": "Comp.256667",
+      "uid": "62-5#2",
+      "id": "62-5",
+      "cx": 989.3373493975903,
+      "cy": 173.9999999999999,
+      "type": 62,
+      "name": "帆布袋",
+      "kind": "order"
+    }
+  ],
+  "config": {
+    "orderSlots": 3,
+    "bufferSlots": 6,
+    "openBufferSlots": 7,
+    "seed": 917919,
+    "itemCount": 8,
+    "coverEdges": 4,
+    "coverMode": "poly-sample"
+  },
+  "unlock": {
+    "label": "3 ad(s): 1 order + 2 buffer",
+    "orderSlots": 3,
+    "bufferSlots": 6,
+    "needOrderAds": 1,
+    "needBufferAds": 2,
+    "adsTotal": 3
+  },
+  "coverCalib": {
+    "ok": 8,
+    "bad": 0,
+    "unknown": 0,
+    "polyCount": 8,
+    "coverRatio": 0.045,
+    "sampleN": 64,
+    "gridN": 64,
+    "exactLimit": 2
+  },
+  "nodes": 9,
+  "boardFile": "F:\\code\\wx-minigame-kit\\games\\fkszw\\bot\\logs\\board_2026-11-30T15-25-00_8i_19379.json",
+  "source": "dump-offline",
+  "dumpOpenBuf": 7,
+  "dumpOpenOrders": 3,
+  "liveVerify": {
+    "ok": true,
+    "checked": 8,
+    "left": 0,
+    "planLen": 8
+  }
+}

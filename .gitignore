@@ -1,0 +1,34 @@
+node_modules/
+**/node_modules/
+**/logs/
+**/*.log
+**/shots/
+.DS_Store
+Thumbs.db
+*.pyc
+__pycache__/
+.venv/
+venv/
+dbg/
+*.board.json
+*.plan.json
+.env
+.env.*
+
+# 构建产物 / 大文件产物,不入库
+dist/
+NUL
+*.b64
+
+# vendor 由 scripts\setup.cmd 自动 clone,不入库
+vendor/WMPFDebugger/
+
+# 教程输出中的截帧 png 也是视频产物
+games/fkszw/docs/tutorials/**/frames/
+games/fkszw/docs/tutorials/**/narration/
+
+# 视频与音频产物(教程 mp4/配音 mp3/截帧)
+*.mp4
+*.mp3
+games/fkszw/docs/tutorials/out/
+games/fkszw/docs/tutorials/sims/

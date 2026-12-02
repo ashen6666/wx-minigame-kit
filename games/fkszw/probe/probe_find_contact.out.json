@@ -1,0 +1,95 @@
+{
+  "helpers": {
+    "getContactOverlapPercent": "function(t,n,x){void 0===x&&(x=64);var i=this[a(\"0xeca\")](t);if(!i||0===n[a(\"0xd91\")])return 0;for(var r,s=[],o=e(n);!(r=o()).done;){var c=r[a(\"0x148b\")];if(c&&c!==t){var u=this[a(\"0xeca\")](c);u&&u.length>=3&&s[a(\"0x8c9\")](u)}}if(0===s.length)return 0;var f=this.getPolygonArea(i);if(f<=this[a(\"0x630\")])return 0;if(s.length<=this[a(\"0x411\")]){var l=this[a(\"0x163c\")](i,s);if(null!==l)return Math[a(\"0x1242\")](0,Math[a(\"0x10f2\")](1,l/f))}return this[a(\"0xeb3\")](i,s,x)}",
+    "isPolygonContact": "function(t,e,n){void 0===n&&(n=0);var x=this[a(\"0xeca\")](t),i=this[a(\"0xeca\")](e);return!(!x||!i)&&!!this.hasPolygonContact(x,i)&&(n<=0||this[a(\"0xafc\")](x,i)>=n)}"
+  },
+  "decoded": {
+    "0x1410": "isPolygonContact",
+    "0x11a2": "getContactOverlapPercent",
+    "0x779": "ndImg",
+    "0x788": "intersects",
+    "0x9b4": "getRect",
+    "0xd91": "length"
+  },
+  "candidates": [
+    {
+      "name": "x",
+      "has": {
+        "getContactOverlapPercent": false,
+        "isPolygonContact": false
+      },
+      "src": {},
+      "keys": [
+        "RatioSampler",
+        "sampleAnimationCurve"
+      ]
+    },
+    {
+      "name": "L",
+      "has": {
+        "getContactOverlapPercent": false,
+        "isPolygonContact": false
+      },
+      "src": {},
+      "keys": [
+        "coverLid"
+      ]
+    },
+    {
+      "name": "wx",
+      "has": {
+        "getContactOverlapPercent": false,
+        "isPolygonContact": false
+      },
+      "src": {},
+      "keys": [
+        "startBluetoothDevicesDiscovery",
+        "stopBluetoothDevicesDiscovery",
+        "startBeaconDiscovery",
+        "stopBeaconDiscovery",
+        "onPointerLockChange",
+        "offPointerLockChange",
+        "onPointerLockError",
+        "offPointerLockError",
+        "requestPointerLock",
+        "exitPointerLock",
+        "isPointerLocked",
+        "startLocalServiceDiscovery",
+        "stopLocalServiceDiscovery",
+        "onLocalServiceDiscoveryStop",
+        "offLocalServiceDiscoveryStop"
+      ]
+    },
+    {
+      "name": "cc",
+      "has": {
+        "getContactOverlapPercent": false,
+        "isPolygonContact": false
+      },
+      "src": {},
+      "keys": [
+        "RatioSampler",
+        "sampleAnimationCurve"
+      ]
+    }
+  ],
+  "var__": {
+    "type": "object",
+    "bag": [],
+    "src": null
+  },
+  "var_w": {
+    "type": "function",
+    "bag": [
+      {
+        "tag": "self.getContactOverlapPercent",
+        "src": "function(t,n,x){void 0===x&&(x=64);var i=this[a(\"0xeca\")](t);if(!i||0===n[a(\"0xd91\")])return 0;for(var r,s=[],o=e(n);!(r=o()).done;){var c=r[a(\"0x148b\")];if(c&&c!==t){var u=this[a(\"0xeca\")](c);u&&u.length>=3&&s[a(\"0x8c9\")](u)}}if(0===s.length)return 0;var f=this.getPolygonArea(i);if(f<=this[a(\"0x630\")])return 0;if(s.length<=this[a(\"0x411\")]){var l=this[a(\"0x163c\")](i,s);if(null!==l)return Math[a(\"0x1242\")](0,Math[a(\"0x10f2\")](1,l/f))}return this[a(\"0xeb3\")](i,s,x)}"
+      },
+      {
+        "tag": "self.isPolygonContact",
+        "src": "function(t,e,n){void 0===n&&(n=0);var x=this[a(\"0xeca\")](t),i=this[a(\"0xeca\")](e);return!(!x||!i)&&!!this.hasPolygonContact(x,i)&&(n<=0||this[a(\"0xafc\")](x,i)>=n)}"
+      }
+    ],
+    "src": "function n(){}"
+  }
+}

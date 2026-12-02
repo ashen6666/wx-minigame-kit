@@ -1,0 +1,30 @@
+<!DOCTYPE html><meta charset=utf-8>
+<body style="margin:0;background:#222;font-family:sans-serif">
+<div style="display:flex;gap:8px;padding:8px">
+  <div><div style="color:#0f0;font-weight:bold">A: 当前映射 screen.y = TOP + rect.y*S</div><canvas id=ca width=561 height=1040></canvas></div>
+  <div><div style="color:#f44;font-weight:bold">B: 垂直翻转</div><canvas id=cb width=561 height=1040></canvas></div>
+</div>
+<script>
+const S=0.6384615384615385, TOP=44;
+Promise.all([
+  new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src='screen_lv105.png';}),
+  fetch('board_lv105_live.json').then(x=>x.json())
+]).then(([img,board])=>{
+  const its=board.items.filter(i=>i.rect);
+  const maxBottom=Math.max(...its.map(i=>i.rect.y+i.rect.h));
+  function draw(cv,flip){
+    const x=cv.getContext('2d');
+    x.drawImage(img,0,0);
+    x.lineWidth=2;
+    its.forEach(it=>{
+      const r=it.rect;
+      const top = flip ? (TOP + (maxBottom - r.y - r.h)*S) : (TOP + r.y*S);
+      x.strokeStyle = it.coveredLive ? 'rgba(255,255,0,.35)' : '#00ff00';
+      x.strokeRect(r.x*S, top, r.w*S, r.h*S);
+    });
+  }
+  draw(document.getElementById('ca'),false);
+  draw(document.getElementById('cb'),true);
+  document.title='done';
+}).catch(e=>{document.title='ERR '+e;});
+</script>

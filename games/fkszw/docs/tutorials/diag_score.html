@@ -1,0 +1,70 @@
+<!DOCTYPE html><meta charset=utf-8>
+<body style="font-family:monospace;background:#111;color:#0f0;padding:16px">
+<div id=out>running...</div>
+<script>
+// 数值判定镜像方向：对 4 种映射，计算"每个可见物品的真实贴图平均色 vs 截图对应区域平均色"
+// 的总色差，最小者=正确。用客观数字代替肉眼。
+const SW0=561, SH0=996, camX=439.3, camY=780, S=0.6384615384615385;
+function loadImg(src){return new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src;});}
+function meanRGB(imgEl){
+  const c=document.createElement('canvas');c.width=imgEl.width;c.height=imgEl.height;
+  const g=c.getContext('2d');g.drawImage(imgEl,0,0);
+  const d=g.getImageData(0,0,c.width,c.height).data;
+  let r=0,gg=0,b=0,n=0;
+  for(let i=0;i<d.length;i+=4){if(d[i+3]>40){r+=d[i];gg+=d[i+1];b+=d[i+2];n++;}}
+  return n?{r:r/n,g:gg/n,b:b/n,coverage:n/(d.length/4)}:null;
+}
+Promise.all([
+  loadImg('screen_now.png'),
+  fetch('board_now.json').then(x=>x.json()),
+  fetch('sprites/manifest.json').then(x=>x.json())
+]).then(async ([shot,board,manifest])=>{
+  const SHOTW=shot.naturalWidth, SHOTH=shot.naturalHeight;
+  const sc=document.createElement('canvas');sc.width=SHOTW;sc.height=SHOTH;
+  const sg=sc.getContext('2d');sg.drawImage(shot,0,0);
+  const sdata=sg.getImageData(0,0,SHOTW,SHOTH).data;
+  function regionMean(cx,cy,w,h){
+    let x0=Math.round((cx-w/2)*SHOTW/SW0), y0=Math.round((cy-h/2)*SHOTH/SH0);
+    let rw=Math.max(2,Math.round(w*SHOTW/SW0)), rh=Math.max(2,Math.round(h*SHOTH/SH0));
+    // clamp
+    if(x0<0||y0<0||x0+rw>SHOTW||y0+rh>SHOTH) return null;
+    const md=sg.getImageData(x0,y0,rw,rh).data;
+    let r=0,g=0,b=0,n=0;
+    for(let i=0;i<md.length;i+=4){r+=md[i];g+=md[i+1];b+=md[i+2];n++;}
+    return {r:r/n,g:g/n,b:b/n};
+  }
+  // preload sprite means
+  const spriteMean={};
+  for(const t of Object.keys(manifest)){
+    try{const im=await loadImg('sprites/'+manifest[t].file);const m=meanRGB(im);if(m&&m.coverage>0.3)spriteMean[t]=m;}catch(e){}
+  }
+  const its=board.items.filter(i=>i.rect && spriteMean[i.type] && !i.coveredLive);
+  const variants={
+    'x正 y正': (cx,cy)=>[(cx-camX)*S+SW0/2,(cy-camY)*S+SH0/2],
+    'x镜 y正': (cx,cy)=>[SW0/2-(cx-camX)*S,(cy-camY)*S+SH0/2],
+    'x正 y镜': (cx,cy)=>[(cx-camX)*S+SW0/2,SH0/2-(cy-camY)*S],
+    'x镜 y镜': (cx,cy)=>[SW0/2-(cx-camX)*S,SH0/2-(cy-camY)*S]
+  };
+  const scores={};
+  for(const name in variants){
+    let total=0,cnt=0;
+    for(const it of its){
+      const cx=it.rect.x+it.rect.w/2, cy=it.rect.y+it.rect.h/2;
+      const [sx,sy]=variants[name](cx,cy);
+      const rm=regionMean(sx,sy,it.rect.w*S,it.rect.h*S);
+      if(!rm)continue;
+      const sm=spriteMean[it.type];
+      total+=Math.abs(rm.r-sm.r)+Math.abs(rm.g-sm.g)+Math.abs(rm.b-sm.b);
+      cnt++;
+    }
+    scores[name]={avg:(total/Math.max(1,cnt)).toFixed(2),n:cnt};
+  }
+  let best=null,bv=1e9;
+  for(const k in scores){if(+scores[k].avg<bv){bv=+scores[k].avg;best=k;}}
+  document.getElementById('out').textContent=
+    'visible+sprite items tested: '+its.length+'\n'+
+    Object.entries(scores).map(([k,v])=>k+': avgColorDist='+v.avg+' (n='+v.n+')').join('\n')+
+    '\n\n>>> BEST (lowest color distance): '+best;
+  document.title='done';
+}).catch(e=>{document.getElementById('out').textContent='ERR '+e;document.title='err';});
+</script>

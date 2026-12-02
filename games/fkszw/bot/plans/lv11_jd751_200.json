@@ -1,0 +1,1846 @@
+{
+  "game": "fkszw",
+  "solved": true,
+  "steps": 200,
+  "plan": [
+    {
+      "n": 139,
+      "hid": "Comp.61050",
+      "uid": "9-4#139",
+      "id": "9-4",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 199,
+      "hid": "Comp.61110",
+      "uid": "9-7#199",
+      "id": "9-7",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 198,
+      "hid": "Comp.61109",
+      "uid": "9-8#198",
+      "id": "9-8",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 192,
+      "hid": "Comp.61103",
+      "uid": "15-15#192",
+      "id": "15-15",
+      "type": 15,
+      "name": "电脑配件",
+      "kind": "order"
+    },
+    {
+      "n": 190,
+      "hid": "Comp.61101",
+      "uid": "15-9#190",
+      "id": "15-9",
+      "type": 15,
+      "name": "电脑配件",
+      "kind": "order"
+    },
+    {
+      "n": 196,
+      "hid": "Comp.61107",
+      "uid": "9-7#196",
+      "id": "9-7",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 191,
+      "hid": "Comp.61102",
+      "uid": "15-11#191",
+      "id": "15-11",
+      "type": 15,
+      "name": "电脑配件",
+      "kind": "order"
+    },
+    {
+      "n": 195,
+      "hid": "Comp.61106",
+      "uid": "9-5#195",
+      "id": "9-5",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 180,
+      "hid": "Comp.61091",
+      "uid": "24-20#180",
+      "id": "24-20",
+      "type": 24,
+      "name": "上衣",
+      "kind": "order"
+    },
+    {
+      "n": 193,
+      "hid": "Comp.61104",
+      "uid": "15-14#193",
+      "id": "15-14",
+      "type": 15,
+      "name": "电脑配件",
+      "kind": "order"
+    },
+    {
+      "n": 172,
+      "hid": "Comp.61083",
+      "uid": "47-7#172",
+      "id": "47-7",
+      "type": 47,
+      "name": "纸箱",
+      "kind": "buffer"
+    },
+    {
+      "n": 169,
+      "hid": "Comp.61080",
+      "uid": "47-1#169",
+      "id": "47-1",
+      "type": 47,
+      "name": "纸箱",
+      "kind": "buffer"
+    },
+    {
+      "n": 178,
+      "hid": "Comp.61089",
+      "uid": "24-16#178",
+      "id": "24-16",
+      "type": 24,
+      "name": "上衣",
+      "kind": "order"
+    },
+    {
+      "n": 188,
+      "hid": "Comp.61099",
+      "uid": "15-3#188",
+      "id": "15-3",
+      "type": 15,
+      "name": "电脑配件",
+      "kind": "order"
+    },
+    {
+      "n": 170,
+      "hid": "Comp.61081",
+      "uid": "47-4#170",
+      "id": "47-4",
+      "type": 47,
+      "name": "纸箱",
+      "kind": "buffer"
+    },
+    {
+      "n": 171,
+      "hid": "Comp.61082",
+      "uid": "47-9#171",
+      "id": "47-9",
+      "type": 47,
+      "name": "纸箱",
+      "kind": "buffer"
+    },
+    {
+      "n": 181,
+      "hid": "Comp.61092",
+      "uid": "24-21#181",
+      "id": "24-21",
+      "type": 24,
+      "name": "上衣",
+      "kind": "order"
+    },
+    {
+      "n": 179,
+      "hid": "Comp.61090",
+      "uid": "24-17#179",
+      "id": "24-17",
+      "type": 24,
+      "name": "上衣",
+      "kind": "order"
+    },
+    {
+      "n": 158,
+      "hid": "Comp.61069",
+      "uid": "36-6#158",
+      "id": "36-6",
+      "type": 36,
+      "name": "水盆",
+      "kind": "buffer"
+    },
+    {
+      "n": 159,
+      "hid": "Comp.61070",
+      "uid": "36-1#159",
+      "id": "36-1",
+      "type": 36,
+      "name": "水盆",
+      "kind": "buffer"
+    },
+    {
+      "n": 186,
+      "hid": "Comp.61097",
+      "uid": "4-5#186",
+      "id": "4-5",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 184,
+      "hid": "Comp.61095",
+      "uid": "4-7#184",
+      "id": "4-7",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 183,
+      "hid": "Comp.61094",
+      "uid": "4-2#183",
+      "id": "4-2",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 185,
+      "hid": "Comp.61096",
+      "uid": "4-8#185",
+      "id": "4-8",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 49,
+      "hid": "Comp.60960",
+      "uid": "15-11#49",
+      "id": "15-11",
+      "type": 15,
+      "name": "电脑配件",
+      "kind": "order"
+    },
+    {
+      "n": 194,
+      "hid": "Comp.61105",
+      "uid": "36-1#194",
+      "id": "36-1",
+      "type": 36,
+      "name": "水盆",
+      "kind": "buffer"
+    },
+    {
+      "n": 116,
+      "hid": "Comp.61027",
+      "uid": "4-6#116",
+      "id": "4-6",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 187,
+      "hid": "Comp.61098",
+      "uid": "30-4#187",
+      "id": "30-4",
+      "type": 30,
+      "name": "衣架",
+      "kind": "order"
+    },
+    {
+      "n": 166,
+      "hid": "Comp.61077",
+      "uid": "30-3#166",
+      "id": "30-3",
+      "type": 30,
+      "name": "衣架",
+      "kind": "order"
+    },
+    {
+      "n": 165,
+      "hid": "Comp.61076",
+      "uid": "30-5#165",
+      "id": "30-5",
+      "type": 30,
+      "name": "衣架",
+      "kind": "order"
+    },
+    {
+      "n": 167,
+      "hid": "Comp.61078",
+      "uid": "30-6#167",
+      "id": "30-6",
+      "type": 30,
+      "name": "衣架",
+      "kind": "order"
+    },
+    {
+      "n": 168,
+      "hid": "Comp.61079",
+      "uid": "30-7#168",
+      "id": "30-7",
+      "type": 30,
+      "name": "衣架",
+      "kind": "order"
+    },
+    {
+      "n": 132,
+      "hid": "Comp.61043",
+      "uid": "50-3#132",
+      "id": "50-3",
+      "type": 50,
+      "name": "书包",
+      "kind": "buffer"
+    },
+    {
+      "n": 135,
+      "hid": "Comp.61046",
+      "uid": "50-4#135",
+      "id": "50-4",
+      "type": 50,
+      "name": "书包",
+      "kind": "buffer"
+    },
+    {
+      "n": 176,
+      "hid": "Comp.61087",
+      "uid": "18-1#176",
+      "id": "18-1",
+      "type": 18,
+      "name": "手机",
+      "kind": "order"
+    },
+    {
+      "n": 174,
+      "hid": "Comp.61085",
+      "uid": "18-2#174",
+      "id": "18-2",
+      "type": 18,
+      "name": "手机",
+      "kind": "order"
+    },
+    {
+      "n": 173,
+      "hid": "Comp.61084",
+      "uid": "47-2#173",
+      "id": "47-2",
+      "type": 47,
+      "name": "纸箱",
+      "kind": "order"
+    },
+    {
+      "n": 162,
+      "hid": "Comp.61073",
+      "uid": "11-1#162",
+      "id": "11-1",
+      "type": 11,
+      "name": "帽子",
+      "kind": "order"
+    },
+    {
+      "n": 164,
+      "hid": "Comp.61075",
+      "uid": "11-1#164",
+      "id": "11-1",
+      "type": 11,
+      "name": "帽子",
+      "kind": "order"
+    },
+    {
+      "n": 161,
+      "hid": "Comp.61072",
+      "uid": "11-3#161",
+      "id": "11-3",
+      "type": 11,
+      "name": "帽子",
+      "kind": "order"
+    },
+    {
+      "n": 177,
+      "hid": "Comp.61088",
+      "uid": "18-3#177",
+      "id": "18-3",
+      "type": 18,
+      "name": "手机",
+      "kind": "order"
+    },
+    {
+      "n": 175,
+      "hid": "Comp.61086",
+      "uid": "18-4#175",
+      "id": "18-4",
+      "type": 18,
+      "name": "手机",
+      "kind": "order"
+    },
+    {
+      "n": 157,
+      "hid": "Comp.61068",
+      "uid": "36-5#157",
+      "id": "36-5",
+      "type": 36,
+      "name": "水盆",
+      "kind": "order"
+    },
+    {
+      "n": 156,
+      "hid": "Comp.61067",
+      "uid": "30-1#156",
+      "id": "30-1",
+      "type": 30,
+      "name": "衣架",
+      "kind": "order"
+    },
+    {
+      "n": 153,
+      "hid": "Comp.61064",
+      "uid": "30-6#153",
+      "id": "30-6",
+      "type": 30,
+      "name": "衣架",
+      "kind": "order"
+    },
+    {
+      "n": 152,
+      "hid": "Comp.61063",
+      "uid": "30-2#152",
+      "id": "30-2",
+      "type": 30,
+      "name": "衣架",
+      "kind": "order"
+    },
+    {
+      "n": 154,
+      "hid": "Comp.61065",
+      "uid": "30-3#154",
+      "id": "30-3",
+      "type": 30,
+      "name": "衣架",
+      "kind": "order"
+    },
+    {
+      "n": 150,
+      "hid": "Comp.61061",
+      "uid": "30-4#150",
+      "id": "30-4",
+      "type": 30,
+      "name": "衣架",
+      "kind": "order"
+    },
+    {
+      "n": 163,
+      "hid": "Comp.61074",
+      "uid": "11-3#163",
+      "id": "11-3",
+      "type": 11,
+      "name": "帽子",
+      "kind": "order"
+    },
+    {
+      "n": 146,
+      "hid": "Comp.61057",
+      "uid": "12-1#146",
+      "id": "12-1",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 147,
+      "hid": "Comp.61058",
+      "uid": "12-4#147",
+      "id": "12-4",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 148,
+      "hid": "Comp.61059",
+      "uid": "12-2#148",
+      "id": "12-2",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 100,
+      "hid": "Comp.61011",
+      "uid": "12-1#100",
+      "id": "12-1",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 143,
+      "hid": "Comp.61054",
+      "uid": "39-4#143",
+      "id": "39-4",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "order"
+    },
+    {
+      "n": 107,
+      "hid": "Comp.61018",
+      "uid": "7-4#107",
+      "id": "7-4",
+      "type": 7,
+      "name": "果皮",
+      "kind": "buffer"
+    },
+    {
+      "n": 145,
+      "hid": "Comp.61056",
+      "uid": "39-1#145",
+      "id": "39-1",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "order"
+    },
+    {
+      "n": 141,
+      "hid": "Comp.61052",
+      "uid": "39-5#141",
+      "id": "39-5",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "order"
+    },
+    {
+      "n": 144,
+      "hid": "Comp.61055",
+      "uid": "39-6#144",
+      "id": "39-6",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "order"
+    },
+    {
+      "n": 122,
+      "hid": "Comp.61033",
+      "uid": "7-9#122",
+      "id": "7-9",
+      "type": 7,
+      "name": "果皮",
+      "kind": "buffer"
+    },
+    {
+      "n": 120,
+      "hid": "Comp.61031",
+      "uid": "7-4#120",
+      "id": "7-4",
+      "type": 7,
+      "name": "果皮",
+      "kind": "buffer"
+    },
+    {
+      "n": 103,
+      "hid": "Comp.61014",
+      "uid": "7-1#103",
+      "id": "7-1",
+      "type": 7,
+      "name": "果皮",
+      "kind": "buffer"
+    },
+    {
+      "n": 151,
+      "hid": "Comp.61062",
+      "uid": "30-5#151",
+      "id": "30-5",
+      "type": 30,
+      "name": "衣架",
+      "kind": "order"
+    },
+    {
+      "n": 197,
+      "hid": "Comp.61108",
+      "uid": "9-9#197",
+      "id": "9-9",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 138,
+      "hid": "Comp.61049",
+      "uid": "9-8#138",
+      "id": "9-8",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 137,
+      "hid": "Comp.61048",
+      "uid": "9-5#137",
+      "id": "9-5",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 136,
+      "hid": "Comp.61047",
+      "uid": "9-7#136",
+      "id": "9-7",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 76,
+      "hid": "Comp.60987",
+      "uid": "9-1#76",
+      "id": "9-1",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 134,
+      "hid": "Comp.61045",
+      "uid": "50-6#134",
+      "id": "50-6",
+      "type": 50,
+      "name": "书包",
+      "kind": "order"
+    },
+    {
+      "n": 133,
+      "hid": "Comp.61044",
+      "uid": "50-9#133",
+      "id": "50-9",
+      "type": 50,
+      "name": "书包",
+      "kind": "order"
+    },
+    {
+      "n": 128,
+      "hid": "Comp.61039",
+      "uid": "5-5#128",
+      "id": "5-5",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 155,
+      "hid": "Comp.61066",
+      "uid": "5-4#155",
+      "id": "5-4",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 142,
+      "hid": "Comp.61053",
+      "uid": "39-3#142",
+      "id": "39-3",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "order"
+    },
+    {
+      "n": 129,
+      "hid": "Comp.61040",
+      "uid": "5-3#129",
+      "id": "5-3",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 131,
+      "hid": "Comp.61042",
+      "uid": "5-1#131",
+      "id": "5-1",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 127,
+      "hid": "Comp.61038",
+      "uid": "8-8#127",
+      "id": "8-8",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 125,
+      "hid": "Comp.61036",
+      "uid": "8-7#125",
+      "id": "8-7",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 130,
+      "hid": "Comp.61041",
+      "uid": "5-2#130",
+      "id": "5-2",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 118,
+      "hid": "Comp.61029",
+      "uid": "4-2#118",
+      "id": "4-2",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 72,
+      "hid": "Comp.60983",
+      "uid": "36-2#72",
+      "id": "36-2",
+      "type": 36,
+      "name": "水盆",
+      "kind": "buffer"
+    },
+    {
+      "n": 114,
+      "hid": "Comp.61025",
+      "uid": "4-1#114",
+      "id": "4-1",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 117,
+      "hid": "Comp.61028",
+      "uid": "4-5#117",
+      "id": "4-5",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 182,
+      "hid": "Comp.61093",
+      "uid": "4-1#182",
+      "id": "4-1",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 160,
+      "hid": "Comp.61071",
+      "uid": "36-5#160",
+      "id": "36-5",
+      "type": 36,
+      "name": "水盆",
+      "kind": "buffer"
+    },
+    {
+      "n": 115,
+      "hid": "Comp.61026",
+      "uid": "4-3#115",
+      "id": "4-3",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 113,
+      "hid": "Comp.61024",
+      "uid": "4-1#113",
+      "id": "4-1",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 126,
+      "hid": "Comp.61037",
+      "uid": "8-9#126",
+      "id": "8-9",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 109,
+      "hid": "Comp.61020",
+      "uid": "14-3#109",
+      "id": "14-3",
+      "type": 14,
+      "name": "袜子",
+      "kind": "order"
+    },
+    {
+      "n": 112,
+      "hid": "Comp.61023",
+      "uid": "14-3#112",
+      "id": "14-3",
+      "type": 14,
+      "name": "袜子",
+      "kind": "order"
+    },
+    {
+      "n": 82,
+      "hid": "Comp.60993",
+      "uid": "14-2#82",
+      "id": "14-2",
+      "type": 14,
+      "name": "袜子",
+      "kind": "order"
+    },
+    {
+      "n": 81,
+      "hid": "Comp.60992",
+      "uid": "14-3#81",
+      "id": "14-3",
+      "type": 14,
+      "name": "袜子",
+      "kind": "order"
+    },
+    {
+      "n": 104,
+      "hid": "Comp.61015",
+      "uid": "7-5#104",
+      "id": "7-5",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 121,
+      "hid": "Comp.61032",
+      "uid": "7-3#121",
+      "id": "7-3",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 108,
+      "hid": "Comp.61019",
+      "uid": "7-3#108",
+      "id": "7-3",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 106,
+      "hid": "Comp.61017",
+      "uid": "7-2#106",
+      "id": "7-2",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 119,
+      "hid": "Comp.61030",
+      "uid": "7-2#119",
+      "id": "7-2",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 189,
+      "hid": "Comp.61100",
+      "uid": "15-13#189",
+      "id": "15-13",
+      "type": 15,
+      "name": "电脑配件",
+      "kind": "buffer"
+    },
+    {
+      "n": 124,
+      "hid": "Comp.61035",
+      "uid": "8-1#124",
+      "id": "8-1",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 65,
+      "hid": "Comp.60976",
+      "uid": "50-4#65",
+      "id": "50-4",
+      "type": 50,
+      "name": "书包",
+      "kind": "buffer"
+    },
+    {
+      "n": 140,
+      "hid": "Comp.61051",
+      "uid": "9-5#140",
+      "id": "9-5",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "buffer"
+    },
+    {
+      "n": 123,
+      "hid": "Comp.61034",
+      "uid": "8-3#123",
+      "id": "8-3",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 149,
+      "hid": "Comp.61060",
+      "uid": "12-3#149",
+      "id": "12-3",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 101,
+      "hid": "Comp.61012",
+      "uid": "12-4#101",
+      "id": "12-4",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 99,
+      "hid": "Comp.61010",
+      "uid": "12-4#99",
+      "id": "12-4",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 2,
+      "hid": "Comp.60913",
+      "uid": "12-4#2",
+      "id": "12-4",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 96,
+      "hid": "Comp.61007",
+      "uid": "6-3#96",
+      "id": "6-3",
+      "type": 6,
+      "name": "废纸",
+      "kind": "order"
+    },
+    {
+      "n": 98,
+      "hid": "Comp.61009",
+      "uid": "6-3#98",
+      "id": "6-3",
+      "type": 6,
+      "name": "废纸",
+      "kind": "order"
+    },
+    {
+      "n": 94,
+      "hid": "Comp.61005",
+      "uid": "6-3#94",
+      "id": "6-3",
+      "type": 6,
+      "name": "废纸",
+      "kind": "order"
+    },
+    {
+      "n": 95,
+      "hid": "Comp.61006",
+      "uid": "6-2#95",
+      "id": "6-2",
+      "type": 6,
+      "name": "废纸",
+      "kind": "order"
+    },
+    {
+      "n": 97,
+      "hid": "Comp.61008",
+      "uid": "6-2#97",
+      "id": "6-2",
+      "type": 6,
+      "name": "废纸",
+      "kind": "order"
+    },
+    {
+      "n": 93,
+      "hid": "Comp.61004",
+      "uid": "52-3#93",
+      "id": "52-3",
+      "type": 52,
+      "name": "课本",
+      "kind": "order"
+    },
+    {
+      "n": 92,
+      "hid": "Comp.61003",
+      "uid": "52-7#92",
+      "id": "52-7",
+      "type": 52,
+      "name": "课本",
+      "kind": "order"
+    },
+    {
+      "n": 90,
+      "hid": "Comp.61001",
+      "uid": "52-6#90",
+      "id": "52-6",
+      "type": 52,
+      "name": "课本",
+      "kind": "order"
+    },
+    {
+      "n": 38,
+      "hid": "Comp.60949",
+      "uid": "52-5#38",
+      "id": "52-5",
+      "type": 52,
+      "name": "课本",
+      "kind": "order"
+    },
+    {
+      "n": 89,
+      "hid": "Comp.61000",
+      "uid": "52-4#89",
+      "id": "52-4",
+      "type": 52,
+      "name": "课本",
+      "kind": "order"
+    },
+    {
+      "n": 88,
+      "hid": "Comp.60999",
+      "uid": "52-1#88",
+      "id": "52-1",
+      "type": 52,
+      "name": "课本",
+      "kind": "order"
+    },
+    {
+      "n": 84,
+      "hid": "Comp.60995",
+      "uid": "9-9#84",
+      "id": "9-9",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 86,
+      "hid": "Comp.60997",
+      "uid": "9-5#86",
+      "id": "9-5",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 87,
+      "hid": "Comp.60998",
+      "uid": "9-2#87",
+      "id": "9-2",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 5,
+      "hid": "Comp.60916",
+      "uid": "9-4#5",
+      "id": "9-4",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 110,
+      "hid": "Comp.61021",
+      "uid": "14-4#110",
+      "id": "14-4",
+      "type": 14,
+      "name": "袜子",
+      "kind": "order"
+    },
+    {
+      "n": 78,
+      "hid": "Comp.60989",
+      "uid": "14-4#78",
+      "id": "14-4",
+      "type": 14,
+      "name": "袜子",
+      "kind": "order"
+    },
+    {
+      "n": 105,
+      "hid": "Comp.61016",
+      "uid": "7-6#105",
+      "id": "7-6",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 75,
+      "hid": "Comp.60986",
+      "uid": "36-6#75",
+      "id": "36-6",
+      "type": 36,
+      "name": "水盆",
+      "kind": "order"
+    },
+    {
+      "n": 111,
+      "hid": "Comp.61022",
+      "uid": "14-2#111",
+      "id": "14-2",
+      "type": 14,
+      "name": "袜子",
+      "kind": "order"
+    },
+    {
+      "n": 79,
+      "hid": "Comp.60990",
+      "uid": "14-2#79",
+      "id": "14-2",
+      "type": 14,
+      "name": "袜子",
+      "kind": "order"
+    },
+    {
+      "n": 77,
+      "hid": "Comp.60988",
+      "uid": "14-3#77",
+      "id": "14-3",
+      "type": 14,
+      "name": "袜子",
+      "kind": "order"
+    },
+    {
+      "n": 80,
+      "hid": "Comp.60991",
+      "uid": "14-4#80",
+      "id": "14-4",
+      "type": 14,
+      "name": "袜子",
+      "kind": "order"
+    },
+    {
+      "n": 69,
+      "hid": "Comp.60980",
+      "uid": "54-4#69",
+      "id": "54-4",
+      "type": 54,
+      "name": "文具",
+      "kind": "order"
+    },
+    {
+      "n": 71,
+      "hid": "Comp.60982",
+      "uid": "54-6#71",
+      "id": "54-6",
+      "type": 54,
+      "name": "文具",
+      "kind": "order"
+    },
+    {
+      "n": 67,
+      "hid": "Comp.60978",
+      "uid": "54-1#67",
+      "id": "54-1",
+      "type": 54,
+      "name": "文具",
+      "kind": "order"
+    },
+    {
+      "n": 66,
+      "hid": "Comp.60977",
+      "uid": "54-3#66",
+      "id": "54-3",
+      "type": 54,
+      "name": "文具",
+      "kind": "order"
+    },
+    {
+      "n": 68,
+      "hid": "Comp.60979",
+      "uid": "54-5#68",
+      "id": "54-5",
+      "type": 54,
+      "name": "文具",
+      "kind": "order"
+    },
+    {
+      "n": 73,
+      "hid": "Comp.60984",
+      "uid": "36-3#73",
+      "id": "36-3",
+      "type": 36,
+      "name": "水盆",
+      "kind": "order"
+    },
+    {
+      "n": 58,
+      "hid": "Comp.60969",
+      "uid": "53-9#58",
+      "id": "53-9",
+      "type": 53,
+      "name": "笔记本",
+      "kind": "buffer"
+    },
+    {
+      "n": 41,
+      "hid": "Comp.60952",
+      "uid": "11-3#41",
+      "id": "11-3",
+      "type": 11,
+      "name": "帽子",
+      "kind": "buffer"
+    },
+    {
+      "n": 85,
+      "hid": "Comp.60996",
+      "uid": "9-5#85",
+      "id": "9-5",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "buffer"
+    },
+    {
+      "n": 83,
+      "hid": "Comp.60994",
+      "uid": "9-7#83",
+      "id": "9-7",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "buffer"
+    },
+    {
+      "n": 74,
+      "hid": "Comp.60985",
+      "uid": "36-5#74",
+      "id": "36-5",
+      "type": 36,
+      "name": "水盆",
+      "kind": "order"
+    },
+    {
+      "n": 61,
+      "hid": "Comp.60972",
+      "uid": "50-3#61",
+      "id": "50-3",
+      "type": 50,
+      "name": "书包",
+      "kind": "order"
+    },
+    {
+      "n": 63,
+      "hid": "Comp.60974",
+      "uid": "50-10#63",
+      "id": "50-10",
+      "type": 50,
+      "name": "书包",
+      "kind": "order"
+    },
+    {
+      "n": 62,
+      "hid": "Comp.60973",
+      "uid": "50-8#62",
+      "id": "50-8",
+      "type": 50,
+      "name": "书包",
+      "kind": "order"
+    },
+    {
+      "n": 70,
+      "hid": "Comp.60981",
+      "uid": "54-6#70",
+      "id": "54-6",
+      "type": 54,
+      "name": "文具",
+      "kind": "order"
+    },
+    {
+      "n": 57,
+      "hid": "Comp.60968",
+      "uid": "53-6#57",
+      "id": "53-6",
+      "type": 53,
+      "name": "笔记本",
+      "kind": "order"
+    },
+    {
+      "n": 60,
+      "hid": "Comp.60971",
+      "uid": "53-1#60",
+      "id": "53-1",
+      "type": 53,
+      "name": "笔记本",
+      "kind": "order"
+    },
+    {
+      "n": 64,
+      "hid": "Comp.60975",
+      "uid": "50-6#64",
+      "id": "50-6",
+      "type": 50,
+      "name": "书包",
+      "kind": "order"
+    },
+    {
+      "n": 54,
+      "hid": "Comp.60965",
+      "uid": "27-7#54",
+      "id": "27-7",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 52,
+      "hid": "Comp.60963",
+      "uid": "27-5#52",
+      "id": "27-5",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 56,
+      "hid": "Comp.60967",
+      "uid": "53-1#56",
+      "id": "53-1",
+      "type": 53,
+      "name": "笔记本",
+      "kind": "order"
+    },
+    {
+      "n": 51,
+      "hid": "Comp.60962",
+      "uid": "27-4#51",
+      "id": "27-4",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 59,
+      "hid": "Comp.60970",
+      "uid": "53-10#59",
+      "id": "53-10",
+      "type": 53,
+      "name": "笔记本",
+      "kind": "order"
+    },
+    {
+      "n": 46,
+      "hid": "Comp.60957",
+      "uid": "15-3#46",
+      "id": "15-3",
+      "type": 15,
+      "name": "电脑配件",
+      "kind": "order"
+    },
+    {
+      "n": 48,
+      "hid": "Comp.60959",
+      "uid": "15-13#48",
+      "id": "15-13",
+      "type": 15,
+      "name": "电脑配件",
+      "kind": "order"
+    },
+    {
+      "n": 47,
+      "hid": "Comp.60958",
+      "uid": "15-4#47",
+      "id": "15-4",
+      "type": 15,
+      "name": "电脑配件",
+      "kind": "order"
+    },
+    {
+      "n": 55,
+      "hid": "Comp.60966",
+      "uid": "27-4#55",
+      "id": "27-4",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 91,
+      "hid": "Comp.61002",
+      "uid": "52-5#91",
+      "id": "52-5",
+      "type": 52,
+      "name": "课本",
+      "kind": "buffer"
+    },
+    {
+      "n": 53,
+      "hid": "Comp.60964",
+      "uid": "27-6#53",
+      "id": "27-6",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 44,
+      "hid": "Comp.60955",
+      "uid": "11-3#44",
+      "id": "11-3",
+      "type": 11,
+      "name": "帽子",
+      "kind": "order"
+    },
+    {
+      "n": 42,
+      "hid": "Comp.60953",
+      "uid": "11-1#42",
+      "id": "11-1",
+      "type": 11,
+      "name": "帽子",
+      "kind": "order"
+    },
+    {
+      "n": 50,
+      "hid": "Comp.60961",
+      "uid": "1-4#50",
+      "id": "1-4",
+      "type": 1,
+      "name": "长裤",
+      "kind": "buffer"
+    },
+    {
+      "n": 43,
+      "hid": "Comp.60954",
+      "uid": "11-1#43",
+      "id": "11-1",
+      "type": 11,
+      "name": "帽子",
+      "kind": "order"
+    },
+    {
+      "n": 40,
+      "hid": "Comp.60951",
+      "uid": "52-4#40",
+      "id": "52-4",
+      "type": 52,
+      "name": "课本",
+      "kind": "order"
+    },
+    {
+      "n": 39,
+      "hid": "Comp.60950",
+      "uid": "52-6#39",
+      "id": "52-6",
+      "type": 52,
+      "name": "课本",
+      "kind": "order"
+    },
+    {
+      "n": 36,
+      "hid": "Comp.60947",
+      "uid": "52-1#36",
+      "id": "52-1",
+      "type": 52,
+      "name": "课本",
+      "kind": "order"
+    },
+    {
+      "n": 45,
+      "hid": "Comp.60956",
+      "uid": "15-1#45",
+      "id": "15-1",
+      "type": 15,
+      "name": "电脑配件",
+      "kind": "order"
+    },
+    {
+      "n": 14,
+      "hid": "Comp.60925",
+      "uid": "1-13#14",
+      "id": "1-13",
+      "type": 1,
+      "name": "长裤",
+      "kind": "buffer"
+    },
+    {
+      "n": 33,
+      "hid": "Comp.60944",
+      "uid": "33-3#33",
+      "id": "33-3",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 16,
+      "hid": "Comp.60927",
+      "uid": "1-2#16",
+      "id": "1-2",
+      "type": 1,
+      "name": "长裤",
+      "kind": "buffer"
+    },
+    {
+      "n": 34,
+      "hid": "Comp.60945",
+      "uid": "33-5#34",
+      "id": "33-5",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 31,
+      "hid": "Comp.60942",
+      "uid": "33-1#31",
+      "id": "33-1",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 13,
+      "hid": "Comp.60924",
+      "uid": "1-16#13",
+      "id": "1-16",
+      "type": 1,
+      "name": "长裤",
+      "kind": "buffer"
+    },
+    {
+      "n": 32,
+      "hid": "Comp.60943",
+      "uid": "33-2#32",
+      "id": "33-2",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 37,
+      "hid": "Comp.60948",
+      "uid": "52-3#37",
+      "id": "52-3",
+      "type": 52,
+      "name": "课本",
+      "kind": "order"
+    },
+    {
+      "n": 27,
+      "hid": "Comp.60938",
+      "uid": "106-3#27",
+      "id": "106-3",
+      "type": 106,
+      "name": "短裤",
+      "kind": "order"
+    },
+    {
+      "n": 28,
+      "hid": "Comp.60939",
+      "uid": "106-1#28",
+      "id": "106-1",
+      "type": 106,
+      "name": "短裤",
+      "kind": "order"
+    },
+    {
+      "n": 29,
+      "hid": "Comp.60940",
+      "uid": "106-7#29",
+      "id": "106-7",
+      "type": 106,
+      "name": "短裤",
+      "kind": "order"
+    },
+    {
+      "n": 30,
+      "hid": "Comp.60941",
+      "uid": "106-2#30",
+      "id": "106-2",
+      "type": 106,
+      "name": "短裤",
+      "kind": "order"
+    },
+    {
+      "n": 35,
+      "hid": "Comp.60946",
+      "uid": "33-5#35",
+      "id": "33-5",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 24,
+      "hid": "Comp.60935",
+      "uid": "24-2#24",
+      "id": "24-2",
+      "type": 24,
+      "name": "上衣",
+      "kind": "order"
+    },
+    {
+      "n": 22,
+      "hid": "Comp.60933",
+      "uid": "24-5#22",
+      "id": "24-5",
+      "type": 24,
+      "name": "上衣",
+      "kind": "order"
+    },
+    {
+      "n": 25,
+      "hid": "Comp.60936",
+      "uid": "24-4#25",
+      "id": "24-4",
+      "type": 24,
+      "name": "上衣",
+      "kind": "order"
+    },
+    {
+      "n": 26,
+      "hid": "Comp.60937",
+      "uid": "106-2#26",
+      "id": "106-2",
+      "type": 106,
+      "name": "短裤",
+      "kind": "order"
+    },
+    {
+      "n": 21,
+      "hid": "Comp.60932",
+      "uid": "24-11#21",
+      "id": "24-11",
+      "type": 24,
+      "name": "上衣",
+      "kind": "order"
+    },
+    {
+      "n": 19,
+      "hid": "Comp.60930",
+      "uid": "16-4#19",
+      "id": "16-4",
+      "type": 16,
+      "name": "鞋子",
+      "kind": "order"
+    },
+    {
+      "n": 20,
+      "hid": "Comp.60931",
+      "uid": "16-9#20",
+      "id": "16-9",
+      "type": 16,
+      "name": "鞋子",
+      "kind": "order"
+    },
+    {
+      "n": 18,
+      "hid": "Comp.60929",
+      "uid": "16-3#18",
+      "id": "16-3",
+      "type": 16,
+      "name": "鞋子",
+      "kind": "order"
+    },
+    {
+      "n": 17,
+      "hid": "Comp.60928",
+      "uid": "16-1#17",
+      "id": "16-1",
+      "type": 16,
+      "name": "鞋子",
+      "kind": "order"
+    },
+    {
+      "n": 11,
+      "hid": "Comp.60922",
+      "uid": "1-1#11",
+      "id": "1-1",
+      "type": 1,
+      "name": "长裤",
+      "kind": "order"
+    },
+    {
+      "n": 23,
+      "hid": "Comp.60934",
+      "uid": "24-3#23",
+      "id": "24-3",
+      "type": 24,
+      "name": "上衣",
+      "kind": "order"
+    },
+    {
+      "n": 6,
+      "hid": "Comp.60917",
+      "uid": "9-2#6",
+      "id": "9-2",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 10,
+      "hid": "Comp.60921",
+      "uid": "9-9#10",
+      "id": "9-9",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 8,
+      "hid": "Comp.60919",
+      "uid": "9-7#8",
+      "id": "9-7",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 7,
+      "hid": "Comp.60918",
+      "uid": "9-5#7",
+      "id": "9-5",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 9,
+      "hid": "Comp.60920",
+      "uid": "9-9#9",
+      "id": "9-9",
+      "type": 9,
+      "name": "体育用品",
+      "kind": "order"
+    },
+    {
+      "n": 102,
+      "hid": "Comp.61013",
+      "uid": "12-3#102",
+      "id": "12-3",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 3,
+      "hid": "Comp.60914",
+      "uid": "12-2#3",
+      "id": "12-2",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 12,
+      "hid": "Comp.60923",
+      "uid": "1-19#12",
+      "id": "1-19",
+      "type": 1,
+      "name": "长裤",
+      "kind": "order"
+    },
+    {
+      "n": 4,
+      "hid": "Comp.60915",
+      "uid": "12-3#4",
+      "id": "12-3",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 0,
+      "hid": "Comp.60911",
+      "uid": "12-4#0",
+      "id": "12-4",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 15,
+      "hid": "Comp.60926",
+      "uid": "1-20#15",
+      "id": "1-20",
+      "type": 1,
+      "name": "长裤",
+      "kind": "order"
+    },
+    {
+      "n": 1,
+      "hid": "Comp.60912",
+      "uid": "12-1#1",
+      "id": "12-1",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    }
+  ],
+  "config": {
+    "orderSlots": 2,
+    "bufferSlots": 6,
+    "openBufferSlots": 5,
+    "seed": 910000,
+    "itemCount": 200,
+    "coverEdges": 1293,
+    "coverMode": "poly-sample"
+  },
+  "unlock": {
+    "label": "2 ad(s): 0 order + 2 buffer",
+    "orderSlots": 2,
+    "bufferSlots": 6,
+    "needOrderAds": 0,
+    "needBufferAds": 2,
+    "adsTotal": 2
+  },
+  "coverCalib": {
+    "ok": 200,
+    "bad": 0,
+    "unknown": 0,
+    "polyCount": 200,
+    "coverRatio": 0.045,
+    "sampleN": 64,
+    "gridN": 64,
+    "exactLimit": 2
+  },
+  "nodes": 201,
+  "boardFile": "F:\\code\\wx-minigame-kit\\games\\fkszw\\bot\\logs\\board_2026-11-28T19-56-39.json",
+  "source": "dump-offline",
+  "dumpOpenBuf": 5,
+  "dumpOpenOrders": 2,
+  "liveVerify": {
+    "ok": true,
+    "checked": 40,
+    "left": 160,
+    "planLen": 200
+  },
+  "level": 11
+}

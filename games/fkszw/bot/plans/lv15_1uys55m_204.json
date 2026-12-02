@@ -1,0 +1,1882 @@
+{
+  "game": "fkszw",
+  "solved": true,
+  "steps": 204,
+  "plan": [
+    {
+      "n": 194,
+      "hid": "Comp.84871",
+      "uid": "43-4#194",
+      "id": "43-4",
+      "type": 43,
+      "name": "手套",
+      "kind": "order"
+    },
+    {
+      "n": 201,
+      "hid": "Comp.84878",
+      "uid": "46-2#201",
+      "id": "46-2",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 193,
+      "hid": "Comp.84870",
+      "uid": "43-5#193",
+      "id": "43-5",
+      "type": 43,
+      "name": "手套",
+      "kind": "order"
+    },
+    {
+      "n": 203,
+      "hid": "Comp.84880",
+      "uid": "46-4#203",
+      "id": "46-4",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 199,
+      "hid": "Comp.84876",
+      "uid": "46-4#199",
+      "id": "46-4",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 174,
+      "hid": "Comp.84851",
+      "uid": "46-4#174",
+      "id": "46-4",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 198,
+      "hid": "Comp.84875",
+      "uid": "46-5#198",
+      "id": "46-5",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 195,
+      "hid": "Comp.84872",
+      "uid": "43-2#195",
+      "id": "43-2",
+      "type": 43,
+      "name": "手套",
+      "kind": "order"
+    },
+    {
+      "n": 196,
+      "hid": "Comp.84873",
+      "uid": "43-5#196",
+      "id": "43-5",
+      "type": 43,
+      "name": "手套",
+      "kind": "order"
+    },
+    {
+      "n": 202,
+      "hid": "Comp.84879",
+      "uid": "46-1#202",
+      "id": "46-1",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 192,
+      "hid": "Comp.84869",
+      "uid": "43-3#192",
+      "id": "43-3",
+      "type": 43,
+      "name": "手套",
+      "kind": "order"
+    },
+    {
+      "n": 123,
+      "hid": "Comp.84800",
+      "uid": "46-2#123",
+      "id": "46-2",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 190,
+      "hid": "Comp.84867",
+      "uid": "204-8#190",
+      "id": "204-8",
+      "type": 204,
+      "name": "插座",
+      "kind": "order"
+    },
+    {
+      "n": 186,
+      "hid": "Comp.84863",
+      "uid": "204-3#186",
+      "id": "204-3",
+      "type": 204,
+      "name": "插座",
+      "kind": "order"
+    },
+    {
+      "n": 189,
+      "hid": "Comp.84866",
+      "uid": "204-1#189",
+      "id": "204-1",
+      "type": 204,
+      "name": "插座",
+      "kind": "order"
+    },
+    {
+      "n": 187,
+      "hid": "Comp.84864",
+      "uid": "204-2#187",
+      "id": "204-2",
+      "type": 204,
+      "name": "插座",
+      "kind": "order"
+    },
+    {
+      "n": 191,
+      "hid": "Comp.84868",
+      "uid": "43-1#191",
+      "id": "43-1",
+      "type": 43,
+      "name": "手套",
+      "kind": "order"
+    },
+    {
+      "n": 182,
+      "hid": "Comp.84859",
+      "uid": "7-4#182",
+      "id": "7-4",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 184,
+      "hid": "Comp.84861",
+      "uid": "7-6#184",
+      "id": "7-6",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 73,
+      "hid": "Comp.84750",
+      "uid": "39-3#73",
+      "id": "39-3",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "buffer"
+    },
+    {
+      "n": 181,
+      "hid": "Comp.84858",
+      "uid": "7-3#181",
+      "id": "7-3",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 183,
+      "hid": "Comp.84860",
+      "uid": "7-5#183",
+      "id": "7-5",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 111,
+      "hid": "Comp.84788",
+      "uid": "7-4#111",
+      "id": "7-4",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 108,
+      "hid": "Comp.84785",
+      "uid": "7-2#108",
+      "id": "7-2",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 112,
+      "hid": "Comp.84789",
+      "uid": "7-6#112",
+      "id": "7-6",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 197,
+      "hid": "Comp.84874",
+      "uid": "46-10#197",
+      "id": "46-10",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 155,
+      "hid": "Comp.84832",
+      "uid": "46-4#155",
+      "id": "46-4",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 175,
+      "hid": "Comp.84852",
+      "uid": "46-5#175",
+      "id": "46-5",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 121,
+      "hid": "Comp.84798",
+      "uid": "46-6#121",
+      "id": "46-6",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 200,
+      "hid": "Comp.84877",
+      "uid": "46-3#200",
+      "id": "46-3",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 176,
+      "hid": "Comp.84853",
+      "uid": "46-5#176",
+      "id": "46-5",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 177,
+      "hid": "Comp.84854",
+      "uid": "46-1#177",
+      "id": "46-1",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 171,
+      "hid": "Comp.84848",
+      "uid": "33-4#171",
+      "id": "33-4",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 144,
+      "hid": "Comp.84821",
+      "uid": "33-2#144",
+      "id": "33-2",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 143,
+      "hid": "Comp.84820",
+      "uid": "33-1#143",
+      "id": "33-1",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 170,
+      "hid": "Comp.84847",
+      "uid": "33-5#170",
+      "id": "33-5",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 167,
+      "hid": "Comp.84844",
+      "uid": "5-3#167",
+      "id": "5-3",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 166,
+      "hid": "Comp.84843",
+      "uid": "5-5#166",
+      "id": "5-5",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 154,
+      "hid": "Comp.84831",
+      "uid": "5-2#154",
+      "id": "5-2",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 151,
+      "hid": "Comp.84828",
+      "uid": "5-1#151",
+      "id": "5-1",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 165,
+      "hid": "Comp.84842",
+      "uid": "5-1#165",
+      "id": "5-1",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 150,
+      "hid": "Comp.84827",
+      "uid": "5-2#150",
+      "id": "5-2",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 162,
+      "hid": "Comp.84839",
+      "uid": "5-2#162",
+      "id": "5-2",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 153,
+      "hid": "Comp.84830",
+      "uid": "5-4#153",
+      "id": "5-4",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 159,
+      "hid": "Comp.84836",
+      "uid": "4-8#159",
+      "id": "4-8",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 157,
+      "hid": "Comp.84834",
+      "uid": "4-3#157",
+      "id": "4-3",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 156,
+      "hid": "Comp.84833",
+      "uid": "4-1#156",
+      "id": "4-1",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 85,
+      "hid": "Comp.84762",
+      "uid": "4-7#85",
+      "id": "4-7",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 188,
+      "hid": "Comp.84865",
+      "uid": "204-5#188",
+      "id": "204-5",
+      "type": 204,
+      "name": "插座",
+      "kind": "order"
+    },
+    {
+      "n": 164,
+      "hid": "Comp.84841",
+      "uid": "5-2#164",
+      "id": "5-2",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 163,
+      "hid": "Comp.84840",
+      "uid": "5-1#163",
+      "id": "5-1",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 41,
+      "hid": "Comp.84718",
+      "uid": "36-4#41",
+      "id": "36-4",
+      "type": 36,
+      "name": "水盆",
+      "kind": "buffer"
+    },
+    {
+      "n": 149,
+      "hid": "Comp.84826",
+      "uid": "5-1#149",
+      "id": "5-1",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 152,
+      "hid": "Comp.84829",
+      "uid": "5-4#152",
+      "id": "5-4",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 161,
+      "hid": "Comp.84838",
+      "uid": "5-4#161",
+      "id": "5-4",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 160,
+      "hid": "Comp.84837",
+      "uid": "5-4#160",
+      "id": "5-4",
+      "type": 5,
+      "name": "易拉罐",
+      "kind": "order"
+    },
+    {
+      "n": 168,
+      "hid": "Comp.84845",
+      "uid": "33-1#168",
+      "id": "33-1",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 148,
+      "hid": "Comp.84825",
+      "uid": "33-2#148",
+      "id": "33-2",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 145,
+      "hid": "Comp.84822",
+      "uid": "33-3#145",
+      "id": "33-3",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 147,
+      "hid": "Comp.84824",
+      "uid": "33-4#147",
+      "id": "33-4",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 169,
+      "hid": "Comp.84846",
+      "uid": "33-3#169",
+      "id": "33-3",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 146,
+      "hid": "Comp.84823",
+      "uid": "33-5#146",
+      "id": "33-5",
+      "type": 33,
+      "name": "纸巾",
+      "kind": "order"
+    },
+    {
+      "n": 141,
+      "hid": "Comp.84818",
+      "uid": "8-8#141",
+      "id": "8-8",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 102,
+      "hid": "Comp.84779",
+      "uid": "8-4#102",
+      "id": "8-4",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 139,
+      "hid": "Comp.84816",
+      "uid": "8-2#139",
+      "id": "8-2",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 142,
+      "hid": "Comp.84819",
+      "uid": "8-2#142",
+      "id": "8-2",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 140,
+      "hid": "Comp.84817",
+      "uid": "8-2#140",
+      "id": "8-2",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 138,
+      "hid": "Comp.84815",
+      "uid": "8-2#138",
+      "id": "8-2",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 136,
+      "hid": "Comp.84813",
+      "uid": "8-2#136",
+      "id": "8-2",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 132,
+      "hid": "Comp.84809",
+      "uid": "21-4#132",
+      "id": "21-4",
+      "type": 21,
+      "name": "钥匙",
+      "kind": "order"
+    },
+    {
+      "n": 134,
+      "hid": "Comp.84811",
+      "uid": "21-3#134",
+      "id": "21-3",
+      "type": 21,
+      "name": "钥匙",
+      "kind": "order"
+    },
+    {
+      "n": 133,
+      "hid": "Comp.84810",
+      "uid": "21-3#133",
+      "id": "21-3",
+      "type": 21,
+      "name": "钥匙",
+      "kind": "order"
+    },
+    {
+      "n": 131,
+      "hid": "Comp.84808",
+      "uid": "21-4#131",
+      "id": "21-4",
+      "type": 21,
+      "name": "钥匙",
+      "kind": "order"
+    },
+    {
+      "n": 135,
+      "hid": "Comp.84812",
+      "uid": "21-4#135",
+      "id": "21-4",
+      "type": 21,
+      "name": "钥匙",
+      "kind": "order"
+    },
+    {
+      "n": 125,
+      "hid": "Comp.84802",
+      "uid": "19-38#125",
+      "id": "19-38",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 84,
+      "hid": "Comp.84761",
+      "uid": "4-5#84",
+      "id": "4-5",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 126,
+      "hid": "Comp.84803",
+      "uid": "19-37#126",
+      "id": "19-37",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 61,
+      "hid": "Comp.84738",
+      "uid": "19-3#61",
+      "id": "19-3",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 60,
+      "hid": "Comp.84737",
+      "uid": "19-5#60",
+      "id": "19-5",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 130,
+      "hid": "Comp.84807",
+      "uid": "19-5#130",
+      "id": "19-5",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 45,
+      "hid": "Comp.84722",
+      "uid": "46-5#45",
+      "id": "46-5",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 17,
+      "hid": "Comp.84694",
+      "uid": "19-6#17",
+      "id": "19-6",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 172,
+      "hid": "Comp.84849",
+      "uid": "46-1#172",
+      "id": "46-1",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 124,
+      "hid": "Comp.84801",
+      "uid": "19-39#124",
+      "id": "19-39",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 67,
+      "hid": "Comp.84744",
+      "uid": "44-4#67",
+      "id": "44-4",
+      "type": 44,
+      "name": "刀具",
+      "kind": "order"
+    },
+    {
+      "n": 117,
+      "hid": "Comp.84794",
+      "uid": "46-5#117",
+      "id": "46-5",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 116,
+      "hid": "Comp.84793",
+      "uid": "44-6#116",
+      "id": "44-6",
+      "type": 44,
+      "name": "刀具",
+      "kind": "order"
+    },
+    {
+      "n": 115,
+      "hid": "Comp.84792",
+      "uid": "44-5#115",
+      "id": "44-5",
+      "type": 44,
+      "name": "刀具",
+      "kind": "order"
+    },
+    {
+      "n": 114,
+      "hid": "Comp.84791",
+      "uid": "44-3#114",
+      "id": "44-3",
+      "type": 44,
+      "name": "刀具",
+      "kind": "order"
+    },
+    {
+      "n": 180,
+      "hid": "Comp.84857",
+      "uid": "7-2#180",
+      "id": "7-2",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 185,
+      "hid": "Comp.84862",
+      "uid": "7-2#185",
+      "id": "7-2",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 179,
+      "hid": "Comp.84856",
+      "uid": "7-1#179",
+      "id": "7-1",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 122,
+      "hid": "Comp.84799",
+      "uid": "46-4#122",
+      "id": "46-4",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 178,
+      "hid": "Comp.84855",
+      "uid": "46-4#178",
+      "id": "46-4",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 173,
+      "hid": "Comp.84850",
+      "uid": "46-3#173",
+      "id": "46-3",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 120,
+      "hid": "Comp.84797",
+      "uid": "46-10#120",
+      "id": "46-10",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 104,
+      "hid": "Comp.84781",
+      "uid": "8-1#104",
+      "id": "8-1",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 109,
+      "hid": "Comp.84786",
+      "uid": "7-5#109",
+      "id": "7-5",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 105,
+      "hid": "Comp.84782",
+      "uid": "8-7#105",
+      "id": "8-7",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 33,
+      "hid": "Comp.84710",
+      "uid": "8-3#33",
+      "id": "8-3",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 37,
+      "hid": "Comp.84714",
+      "uid": "8-7#37",
+      "id": "8-7",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 24,
+      "hid": "Comp.84701",
+      "uid": "39-2#24",
+      "id": "39-2",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "buffer"
+    },
+    {
+      "n": 101,
+      "hid": "Comp.84778",
+      "uid": "8-6#101",
+      "id": "8-6",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 137,
+      "hid": "Comp.84814",
+      "uid": "8-4#137",
+      "id": "8-4",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 110,
+      "hid": "Comp.84787",
+      "uid": "7-3#110",
+      "id": "7-3",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 107,
+      "hid": "Comp.84784",
+      "uid": "7-1#107",
+      "id": "7-1",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 71,
+      "hid": "Comp.84748",
+      "uid": "44-6#71",
+      "id": "44-6",
+      "type": 44,
+      "name": "刀具",
+      "kind": "buffer"
+    },
+    {
+      "n": 113,
+      "hid": "Comp.84790",
+      "uid": "44-2#113",
+      "id": "44-2",
+      "type": 44,
+      "name": "刀具",
+      "kind": "buffer"
+    },
+    {
+      "n": 98,
+      "hid": "Comp.84775",
+      "uid": "12-4#98",
+      "id": "12-4",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 29,
+      "hid": "Comp.84706",
+      "uid": "12-4#29",
+      "id": "12-4",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 96,
+      "hid": "Comp.84773",
+      "uid": "12-1#96",
+      "id": "12-1",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 106,
+      "hid": "Comp.84783",
+      "uid": "8-9#106",
+      "id": "8-9",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 94,
+      "hid": "Comp.84771",
+      "uid": "6-3#94",
+      "id": "6-3",
+      "type": 6,
+      "name": "废纸",
+      "kind": "order"
+    },
+    {
+      "n": 95,
+      "hid": "Comp.84772",
+      "uid": "6-3#95",
+      "id": "6-3",
+      "type": 6,
+      "name": "废纸",
+      "kind": "order"
+    },
+    {
+      "n": 90,
+      "hid": "Comp.84767",
+      "uid": "6-3#90",
+      "id": "6-3",
+      "type": 6,
+      "name": "废纸",
+      "kind": "order"
+    },
+    {
+      "n": 30,
+      "hid": "Comp.84707",
+      "uid": "12-4#30",
+      "id": "12-4",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 88,
+      "hid": "Comp.84765",
+      "uid": "27-4#88",
+      "id": "27-4",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 86,
+      "hid": "Comp.84763",
+      "uid": "27-1#86",
+      "id": "27-1",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 89,
+      "hid": "Comp.84766",
+      "uid": "27-11#89",
+      "id": "27-11",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 92,
+      "hid": "Comp.84769",
+      "uid": "6-2#92",
+      "id": "6-2",
+      "type": 6,
+      "name": "废纸",
+      "kind": "order"
+    },
+    {
+      "n": 9,
+      "hid": "Comp.84686",
+      "uid": "27-2#9",
+      "id": "27-2",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 82,
+      "hid": "Comp.84759",
+      "uid": "4-3#82",
+      "id": "4-3",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 158,
+      "hid": "Comp.84835",
+      "uid": "4-6#158",
+      "id": "4-6",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 91,
+      "hid": "Comp.84768",
+      "uid": "6-3#91",
+      "id": "6-3",
+      "type": 6,
+      "name": "废纸",
+      "kind": "order"
+    },
+    {
+      "n": 93,
+      "hid": "Comp.84770",
+      "uid": "6-2#93",
+      "id": "6-2",
+      "type": 6,
+      "name": "废纸",
+      "kind": "order"
+    },
+    {
+      "n": 77,
+      "hid": "Comp.84754",
+      "uid": "7-4#77",
+      "id": "7-4",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 76,
+      "hid": "Comp.84753",
+      "uid": "7-1#76",
+      "id": "7-1",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 78,
+      "hid": "Comp.84755",
+      "uid": "7-2#78",
+      "id": "7-2",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 83,
+      "hid": "Comp.84760",
+      "uid": "4-6#83",
+      "id": "4-6",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 81,
+      "hid": "Comp.84758",
+      "uid": "4-1#81",
+      "id": "4-1",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 79,
+      "hid": "Comp.84756",
+      "uid": "7-3#79",
+      "id": "7-3",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 80,
+      "hid": "Comp.84757",
+      "uid": "7-9#80",
+      "id": "7-9",
+      "type": 7,
+      "name": "果皮",
+      "kind": "order"
+    },
+    {
+      "n": 74,
+      "hid": "Comp.84751",
+      "uid": "39-5#74",
+      "id": "39-5",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "order"
+    },
+    {
+      "n": 72,
+      "hid": "Comp.84749",
+      "uid": "39-2#72",
+      "id": "39-2",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "order"
+    },
+    {
+      "n": 99,
+      "hid": "Comp.84776",
+      "uid": "12-3#99",
+      "id": "12-3",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "buffer"
+    },
+    {
+      "n": 97,
+      "hid": "Comp.84774",
+      "uid": "12-4#97",
+      "id": "12-4",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "buffer"
+    },
+    {
+      "n": 21,
+      "hid": "Comp.84698",
+      "uid": "44-4#21",
+      "id": "44-4",
+      "type": 44,
+      "name": "刀具",
+      "kind": "order"
+    },
+    {
+      "n": 69,
+      "hid": "Comp.84746",
+      "uid": "44-1#69",
+      "id": "44-1",
+      "type": 44,
+      "name": "刀具",
+      "kind": "order"
+    },
+    {
+      "n": 68,
+      "hid": "Comp.84745",
+      "uid": "44-3#68",
+      "id": "44-3",
+      "type": 44,
+      "name": "刀具",
+      "kind": "order"
+    },
+    {
+      "n": 65,
+      "hid": "Comp.84742",
+      "uid": "203-7#65",
+      "id": "203-7",
+      "type": 203,
+      "name": "台灯",
+      "kind": "order"
+    },
+    {
+      "n": 38,
+      "hid": "Comp.84715",
+      "uid": "36-2#38",
+      "id": "36-2",
+      "type": 36,
+      "name": "水盆",
+      "kind": "buffer"
+    },
+    {
+      "n": 64,
+      "hid": "Comp.84741",
+      "uid": "203-9#64",
+      "id": "203-9",
+      "type": 203,
+      "name": "台灯",
+      "kind": "order"
+    },
+    {
+      "n": 63,
+      "hid": "Comp.84740",
+      "uid": "203-8#63",
+      "id": "203-8",
+      "type": 203,
+      "name": "台灯",
+      "kind": "order"
+    },
+    {
+      "n": 66,
+      "hid": "Comp.84743",
+      "uid": "203-8#66",
+      "id": "203-8",
+      "type": 203,
+      "name": "台灯",
+      "kind": "order"
+    },
+    {
+      "n": 14,
+      "hid": "Comp.84691",
+      "uid": "19-6#14",
+      "id": "19-6",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 59,
+      "hid": "Comp.84736",
+      "uid": "19-5#59",
+      "id": "19-5",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 129,
+      "hid": "Comp.84806",
+      "uid": "19-5#129",
+      "id": "19-5",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 13,
+      "hid": "Comp.84690",
+      "uid": "19-6#13",
+      "id": "19-6",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 57,
+      "hid": "Comp.84734",
+      "uid": "19-1#57",
+      "id": "19-1",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 16,
+      "hid": "Comp.84693",
+      "uid": "19-1#16",
+      "id": "19-1",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 56,
+      "hid": "Comp.84733",
+      "uid": "21-4#56",
+      "id": "21-4",
+      "type": 21,
+      "name": "钥匙",
+      "kind": "order"
+    },
+    {
+      "n": 52,
+      "hid": "Comp.84729",
+      "uid": "21-4#52",
+      "id": "21-4",
+      "type": 21,
+      "name": "钥匙",
+      "kind": "order"
+    },
+    {
+      "n": 53,
+      "hid": "Comp.84730",
+      "uid": "21-3#53",
+      "id": "21-3",
+      "type": 21,
+      "name": "钥匙",
+      "kind": "order"
+    },
+    {
+      "n": 55,
+      "hid": "Comp.84732",
+      "uid": "21-3#55",
+      "id": "21-3",
+      "type": 21,
+      "name": "钥匙",
+      "kind": "order"
+    },
+    {
+      "n": 54,
+      "hid": "Comp.84731",
+      "uid": "21-4#54",
+      "id": "21-4",
+      "type": 21,
+      "name": "钥匙",
+      "kind": "order"
+    },
+    {
+      "n": 49,
+      "hid": "Comp.84726",
+      "uid": "204-3#49",
+      "id": "204-3",
+      "type": 204,
+      "name": "插座",
+      "kind": "order"
+    },
+    {
+      "n": 50,
+      "hid": "Comp.84727",
+      "uid": "204-1#50",
+      "id": "204-1",
+      "type": 204,
+      "name": "插座",
+      "kind": "order"
+    },
+    {
+      "n": 51,
+      "hid": "Comp.84728",
+      "uid": "204-9#51",
+      "id": "204-9",
+      "type": 204,
+      "name": "插座",
+      "kind": "order"
+    },
+    {
+      "n": 48,
+      "hid": "Comp.84725",
+      "uid": "204-2#48",
+      "id": "204-2",
+      "type": 204,
+      "name": "插座",
+      "kind": "order"
+    },
+    {
+      "n": 5,
+      "hid": "Comp.84682",
+      "uid": "27-1#5",
+      "id": "27-1",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "buffer"
+    },
+    {
+      "n": 4,
+      "hid": "Comp.84681",
+      "uid": "204-5#4",
+      "id": "204-5",
+      "type": 204,
+      "name": "插座",
+      "kind": "order"
+    },
+    {
+      "n": 42,
+      "hid": "Comp.84719",
+      "uid": "46-3#42",
+      "id": "46-3",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 118,
+      "hid": "Comp.84795",
+      "uid": "46-10#118",
+      "id": "46-10",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 46,
+      "hid": "Comp.84723",
+      "uid": "46-8#46",
+      "id": "46-8",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 47,
+      "hid": "Comp.84724",
+      "uid": "46-7#47",
+      "id": "46-7",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 44,
+      "hid": "Comp.84721",
+      "uid": "46-1#44",
+      "id": "46-1",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 43,
+      "hid": "Comp.84720",
+      "uid": "46-2#43",
+      "id": "46-2",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 119,
+      "hid": "Comp.84796",
+      "uid": "46-9#119",
+      "id": "46-9",
+      "type": 46,
+      "name": "水果",
+      "kind": "order"
+    },
+    {
+      "n": 39,
+      "hid": "Comp.84716",
+      "uid": "36-1#39",
+      "id": "36-1",
+      "type": 36,
+      "name": "水盆",
+      "kind": "order"
+    },
+    {
+      "n": 40,
+      "hid": "Comp.84717",
+      "uid": "36-3#40",
+      "id": "36-3",
+      "type": 36,
+      "name": "水盆",
+      "kind": "order"
+    },
+    {
+      "n": 103,
+      "hid": "Comp.84780",
+      "uid": "8-3#103",
+      "id": "8-3",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 100,
+      "hid": "Comp.84777",
+      "uid": "8-2#100",
+      "id": "8-2",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 34,
+      "hid": "Comp.84711",
+      "uid": "8-1#34",
+      "id": "8-1",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 36,
+      "hid": "Comp.84713",
+      "uid": "8-9#36",
+      "id": "8-9",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 35,
+      "hid": "Comp.84712",
+      "uid": "8-8#35",
+      "id": "8-8",
+      "type": 8,
+      "name": "空玻璃瓶",
+      "kind": "order"
+    },
+    {
+      "n": 31,
+      "hid": "Comp.84708",
+      "uid": "12-1#31",
+      "id": "12-1",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 32,
+      "hid": "Comp.84709",
+      "uid": "12-1#32",
+      "id": "12-1",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 18,
+      "hid": "Comp.84695",
+      "uid": "44-6#18",
+      "id": "44-6",
+      "type": 44,
+      "name": "刀具",
+      "kind": "buffer"
+    },
+    {
+      "n": 70,
+      "hid": "Comp.84747",
+      "uid": "44-5#70",
+      "id": "44-5",
+      "type": 44,
+      "name": "刀具",
+      "kind": "buffer"
+    },
+    {
+      "n": 20,
+      "hid": "Comp.84697",
+      "uid": "44-3#20",
+      "id": "44-3",
+      "type": 44,
+      "name": "刀具",
+      "kind": "buffer"
+    },
+    {
+      "n": 28,
+      "hid": "Comp.84705",
+      "uid": "12-4#28",
+      "id": "12-4",
+      "type": 12,
+      "name": "毛巾",
+      "kind": "order"
+    },
+    {
+      "n": 2,
+      "hid": "Comp.84679",
+      "uid": "42-4#2",
+      "id": "42-4",
+      "type": 42,
+      "name": "围裙",
+      "kind": "order"
+    },
+    {
+      "n": 27,
+      "hid": "Comp.84704",
+      "uid": "39-6#27",
+      "id": "39-6",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "buffer"
+    },
+    {
+      "n": 7,
+      "hid": "Comp.84684",
+      "uid": "4-5#7",
+      "id": "4-5",
+      "type": 4,
+      "name": "零食袋",
+      "kind": "order"
+    },
+    {
+      "n": 75,
+      "hid": "Comp.84752",
+      "uid": "39-6#75",
+      "id": "39-6",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "order"
+    },
+    {
+      "n": 26,
+      "hid": "Comp.84703",
+      "uid": "39-5#26",
+      "id": "39-5",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "order"
+    },
+    {
+      "n": 25,
+      "hid": "Comp.84702",
+      "uid": "39-4#25",
+      "id": "39-4",
+      "type": 39,
+      "name": "热水瓶",
+      "kind": "order"
+    },
+    {
+      "n": 22,
+      "hid": "Comp.84699",
+      "uid": "44-4#22",
+      "id": "44-4",
+      "type": 44,
+      "name": "刀具",
+      "kind": "order"
+    },
+    {
+      "n": 19,
+      "hid": "Comp.84696",
+      "uid": "44-5#19",
+      "id": "44-5",
+      "type": 44,
+      "name": "刀具",
+      "kind": "order"
+    },
+    {
+      "n": 23,
+      "hid": "Comp.84700",
+      "uid": "44-2#23",
+      "id": "44-2",
+      "type": 44,
+      "name": "刀具",
+      "kind": "order"
+    },
+    {
+      "n": 58,
+      "hid": "Comp.84735",
+      "uid": "19-5#58",
+      "id": "19-5",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 128,
+      "hid": "Comp.84805",
+      "uid": "19-5#128",
+      "id": "19-5",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 62,
+      "hid": "Comp.84739",
+      "uid": "19-1#62",
+      "id": "19-1",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 12,
+      "hid": "Comp.84689",
+      "uid": "19-6#12",
+      "id": "19-6",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 127,
+      "hid": "Comp.84804",
+      "uid": "19-36#127",
+      "id": "19-36",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 1,
+      "hid": "Comp.84678",
+      "uid": "42-3#1",
+      "id": "42-3",
+      "type": 42,
+      "name": "围裙",
+      "kind": "order"
+    },
+    {
+      "n": 15,
+      "hid": "Comp.84692",
+      "uid": "19-1#15",
+      "id": "19-1",
+      "type": 19,
+      "name": "餐具",
+      "kind": "order"
+    },
+    {
+      "n": 6,
+      "hid": "Comp.84683",
+      "uid": "27-3#6",
+      "id": "27-3",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 87,
+      "hid": "Comp.84764",
+      "uid": "27-3#87",
+      "id": "27-3",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 8,
+      "hid": "Comp.84685",
+      "uid": "27-4#8",
+      "id": "27-4",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 10,
+      "hid": "Comp.84687",
+      "uid": "27-2#10",
+      "id": "27-2",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    },
+    {
+      "n": 3,
+      "hid": "Comp.84680",
+      "uid": "42-1#3",
+      "id": "42-1",
+      "type": 42,
+      "name": "围裙",
+      "kind": "order"
+    },
+    {
+      "n": 0,
+      "hid": "Comp.84677",
+      "uid": "42-3#0",
+      "id": "42-3",
+      "type": 42,
+      "name": "围裙",
+      "kind": "order"
+    },
+    {
+      "n": 11,
+      "hid": "Comp.84688",
+      "uid": "27-3#11",
+      "id": "27-3",
+      "type": 27,
+      "name": "饮水杯",
+      "kind": "order"
+    }
+  ],
+  "config": {
+    "orderSlots": 2,
+    "bufferSlots": 5,
+    "openBufferSlots": 5,
+    "seed": 910000,
+    "itemCount": 204,
+    "coverEdges": 709,
+    "coverMode": "poly-sample"
+  },
+  "unlock": {
+    "label": "1 ad(s): 0 order + 1 buffer",
+    "orderSlots": 2,
+    "bufferSlots": 5,
+    "needOrderAds": 0,
+    "needBufferAds": 1,
+    "adsTotal": 1
+  },
+  "coverCalib": {
+    "ok": 203,
+    "bad": 1,
+    "unknown": 0,
+    "polyCount": 204,
+    "coverRatio": 0.045,
+    "sampleN": 64,
+    "gridN": 64,
+    "exactLimit": 2
+  },
+  "nodes": 15544,
+  "boardFile": "F:\\code\\wx-minigame-kit\\games\\fkszw\\bot\\logs\\board_2026-11-28T20-47-33.json",
+  "source": "dump-offline",
+  "dumpOpenBuf": 5,
+  "dumpOpenOrders": 2,
+  "liveVerify": {
+    "ok": true,
+    "checked": 40,
+    "left": 164,
+    "planLen": 204
+  },
+  "level": 15
+}
