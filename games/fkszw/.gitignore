@@ -1,0 +1,27 @@
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# 运行日志
+**/logs/
+**/*.log
+*.err
+*.done
+*.flag
+
+# 视频/音频/截帧等产物
+*.mp4
+*.mp3
+*.b64
+docs/tutorials/out/
+docs/tutorials/sims/
+*.json.w*
+
+# 临时调试输出
+dbg/
+shots/

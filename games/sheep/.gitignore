@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# 运行日志与截图产物
+**/logs/
+**/*.log
+**/shots/
+*.mp4
+*.png.b64
